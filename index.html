@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney XD · Inicio</title>
+
+    <!-- FUENTES EXTERNAS DESDE GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;500;600&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+
+    <!-- MENÚ DE NAVEGACIÓN (FLEX) -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Disney <span>XD</span></a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="seccion1.html">El fenómeno</a>
+            <a href="seccion2.html">Las series</a>
+            <a href="seccion3.html">¿Por qué cerró?</a>
+        </nav>
+    </header>
+
+    <!-- ESTRUCTURA CON GRID -->
+    <main>
+
+        <!-- Héroe -->
+        <header class="hero aparece">
+            <div>
+                <h1>¿Qué es Disney XD?</h1>
+                <h2>El canal que marcó a toda una generación</h2>
+                <p class="lead">Acción, comedia y aventura: así era el canal favorito de muchos niños y adolescentes.</p>
+            </div>
+            <img src="img/disneyxd.png" alt="Logo de Disney XD">
+        </header>
+
+        <!-- Contenido -->
+        <section class="tarjeta texto aparece">
+            <h3>Un canal lleno de energía</h3>
+            <p>Disney XD fue un canal de televisión de Disney dirigido principalmente a niños y adolescentes. Se caracterizaba por transmitir series animadas y programas llenos de acción, comedia y aventura, convirtiéndose en uno de los canales más populares para toda una generación.</p>
+
+            <p>El canal se lanzó en <span class="resalta">2009</span> como reemplazo de Jetix y rápidamente ganó popularidad gracias a series como Phineas y Ferb, Gravity Falls, Bajoterra y Kick Buttowski. Su estilo dinámico, divertido y lleno de energía hizo que muchos jóvenes pasaran horas disfrutando de sus programas favoritos.</p>
+
+            <p>Más que un simple canal, Disney XD se convirtió en parte importante de la infancia de muchas personas, dejando recuerdos y momentos que hoy siguen siendo recordados con nostalgia.</p>
+
+            <a href="seccion1.html" class="boton">Conoce el fenómeno →</a>
+        </section>
+
+        <!-- Pie de página -->
+        <!-- Apartado: enlace a la revista completa en PDF -->
+        <aside class="libro aparece">
+            <span>📖 Este es el libro completo del proyecto.</span>
+            <a href="LIBRO_XD.pdf" target="_blank" rel="noopener">Ver revista en PDF</a>
+        </aside>
+
+        <footer class="aparece">
+            <p><span class="reloj" id="anio">2025</span> ·  Realizado por <strong> Juliana Vanegas Jimenez </strong></p>
+        </footer>
+
+    </main>
+
+    <!-- Botón volver arriba (lo controla el JS) -->
+    <button id="arriba" title="Volver arriba">↑</button>
+
+    <!-- FUNCIONES EN JAVASCRIPT -->
+    <script src="funciones.js"></script>
+</body>
+</html>

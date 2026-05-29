@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney XD · Las series</title>
+
+    <!-- FUENTES EXTERNAS DESDE GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;500;600&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="sec2">
+
+    <!-- MENÚ DE NAVEGACIÓN (FLEX) -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Disney <span>XD</span></a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="seccion1.html">El fenómeno</a>
+            <a href="seccion2.html">Las series</a>
+            <a href="seccion3.html">¿Por qué cerró?</a>
+        </nav>
+    </header>
+
+    <!-- ESTRUCTURA CON GRID -->
+    <main>
+
+        <header class="hero aparece">
+            <div>
+                <h1>Las series que marcaron nuestra infancia</h1>
+                <h2>Cada tarde estaba llena de aventuras y risas</h2>
+                <p class="lead">Haz clic en cada serie para descubrir por qué fue tan especial.</p>
+            </div>
+            <img src="img/disneyxd.png" alt="Logo de Disney XD">
+        </header>
+
+        <section class="tarjeta texto aparece">
+            <h3>Personajes inolvidables</h3>
+            <p>Phineas y Ferb, Gravity Falls, Bajoterra y Kick Buttowski fueron algunas de las series más queridas de Disney XD y lograron convertirse en parte importante de la infancia de muchos espectadores. Cada tarde estaba llena de aventuras, risas y personajes que hacían que cada episodio fuera especial.</p>
+
+            <!-- GALERÍA EN GRID -->
+            <div class="galeria">
+                <article class="serie">
+                    <img src="img/phineas.png" alt="Logo de Phineas y Ferb">
+                    <h3>Phineas y Ferb</h3>
+                    <p class="detalle">Enseñó a imaginar sin límites, siguiendo las increíbles invenciones de dos hermanos durante el verano.</p>
+                </article>
+
+                <article class="serie">
+                    <img src="img/gravity.png" alt="Logo de Gravity Falls">
+                    <h3>Gravity Falls</h3>
+                    <p class="detalle">Atrapó a todos con sus misterios y secretos, mezclando comedia y aventuras sobrenaturales.</p>
+                </article>
+
+                <article class="serie">
+                    <img src="img/bajoterra.png" alt="Logo de Bajoterra">
+                    <h3>Bajoterra</h3>
+                    <p class="detalle">Destacó por su acción y trabajo en equipo, con batallas llenas de babosas en un mundo subterráneo.</p>
+                </article>
+
+                <article class="serie">
+                    <img src="img/kick.png" alt="Logo de Kick Buttowski">
+                    <h3>Kick Buttowski</h3>
+                    <p class="detalle">Mostró que nunca hay que rendirse ante los sueños, con desafíos extremos llenos de adrenalina.</p>
+                </article>
+            </div>
+
+            <blockquote>Más que simples caricaturas, estas series crearon recuerdos que hoy siguen siendo recordados con nostalgia. Disney XD no solo entretenía: acompañó a toda una generación.</blockquote>
+
+            <a href="seccion3.html" class="boton">¿Por qué cerró? →</a>
+        </section>
+
+        <!-- Apartado: enlace a la revista completa en PDF -->
+        <aside class="libro aparece">
+            <span>📖 Este es el libro completo del proyecto.</span>
+            <a href="LIBRO_XD.pdf" target="_blank" rel="noopener">Ver revista en PDF</a>
+        </aside>
+
+        <footer class="aparece">
+            <p><span class="reloj" id="anio">2025</span> ·  Realizado por <strong> Juliana Vanegas Jimenez </strong></p>
+        </footer>
+
+    </main>
+
+    <button id="arriba" title="Volver arriba">↑</button>
+
+    <!-- FUNCIONES EN JAVASCRIPT -->
+    <script src="funciones.js"></script>
+</body>
+</html>

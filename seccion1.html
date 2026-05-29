@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney XD · El fenómeno</title>
+
+    <!-- FUENTES EXTERNAS DESDE GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;500;600&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="sec1">
+
+    <!-- MENÚ DE NAVEGACIÓN (FLEX) -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Disney <span>XD</span></a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="seccion1.html">El fenómeno</a>
+            <a href="seccion2.html">Las series</a>
+            <a href="seccion3.html">¿Por qué cerró?</a>
+        </nav>
+    </header>
+
+    <!-- ESTRUCTURA CON GRID -->
+    <main>
+
+        <header class="hero aparece">
+            <div>
+                <h1>El fenómeno Disney XD</h1>
+                <h2>Aventura, humor y acción en cada tarde</h2>
+                <p class="lead">El canal que logró diferenciarse con series dinámicas y personajes inolvidables.</p>
+            </div>
+            <img src="img/disneyxd.png" alt="Logo de Disney XD">
+        </header>
+
+        <section class="tarjeta texto aparece">
+            <h3>Un estilo único</h3>
+            <p>Disney XD se convirtió en uno de los canales más recordados por toda una generación gracias a su mezcla de aventura, humor y acción. Desde su llegada, logró diferenciarse por ofrecer series dinámicas y personajes que rápidamente se ganaron el cariño del público. Cada programa tenía un estilo único, pero todos compartían la capacidad de entretener y crear momentos inolvidables.</p>
+
+            <p>Entre las series más populares del canal se encontraba <span class="resalta">Phineas y Ferb</span>, una caricatura llena de creatividad y diversión que seguía las increíbles invenciones de dos hermanos durante sus vacaciones de verano. También destacó <span class="resalta">Gravity Falls</span>, una serie que mezclaba misterio, comedia y aventuras sobrenaturales, atrapando a los espectadores con sus secretos y personajes inolvidables.</p>
+
+            <p>Otra producción muy querida fue <span class="resalta">Bajoterra</span>, una historia llena de acción y criaturas llamadas babosas, donde los personajes vivían emocionantes batallas en un mundo subterráneo. Por otro lado, <span class="resalta">Kick Buttowski</span> mostró las locuras y desafíos extremos de un niño decidido a convertirse en el mejor doble de riesgo del mundo, dejando momentos divertidos y llenos de adrenalina.</p>
+
+            <blockquote>Más que un canal de televisión, Disney XD representó diversión, imaginación y recuerdos que aún permanecen vivos.</blockquote>
+
+            <a href="seccion2.html" class="boton">Ver las series →</a>
+        </section>
+
+        <!-- Apartado: enlace a la revista completa en PDF -->
+        <aside class="libro aparece">
+            <span>📖 Este es el libro completo del proyecto.</span>
+            <a href="LIBRO_XD.pdf" target="_blank" rel="noopener">Ver revista en PDF</a>
+        </aside>
+
+        <footer class="aparece">
+            <p><span class="reloj" id="anio">2025</span> ·  Realizado por <strong> Juliana Vanegas Jimenez </strong></p>
+        </footer>
+
+    </main>
+
+    <button id="arriba" title="Volver arriba">↑</button>
+
+    <!-- FUNCIONES EN JAVASCRIPT -->
+    <script src="funciones.js"></script>
+</body>
+</html>
